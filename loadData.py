@@ -1,9 +1,7 @@
 import boto3
 
-# IAM CREDENTIALS : IAM helps python code to connect AWS S3
 
-
-#S3-DETAILS
+#S3
 BUCKET_NAME = "today-bucket-forsnowflake-001"
 LOCAL_FILE_NAME = r"C:\Users\alvin\OneDrive\Desktop\assignment-DE1\data\eCommercedataset.csv"
 S3_FILE_NAME = "s3ecommerce-dataset.csv"
@@ -27,7 +25,7 @@ try:
    # CONNECT TO S3 BUCKET
    s3Connection = boto3.client(
        "s3",
-       region_name = "ap-southeast-1"
+
    )
    print("Connected To S3")
    try:
